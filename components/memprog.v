@@ -1,7 +1,7 @@
 module memprog #(
     parameter ADDR_WIDTH = 16, // 16 bits = 65536 posições
     parameter DATA_WIDTH = 32,
-    parameter HEX_FILE = "programa.hex" // Nome do arquivo a carregar
+    parameter HEX_FILE = "components/programa.hex" // Nome do arquivo a carregar
 )(
     input wire clock,
     input wire [ADDR_WIDTH-1:0] address,
