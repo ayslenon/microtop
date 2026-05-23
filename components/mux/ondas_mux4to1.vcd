@@ -1,0 +1,73 @@
+$date
+	Sat Dec 13 19:20:08 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module tb_mux4to1 $end
+$var wire 32 ! t_y [31:0] $end
+$var reg 32 " t_a [31:0] $end
+$var reg 32 # t_b [31:0] $end
+$var reg 32 $ t_c [31:0] $end
+$var reg 32 % t_d [31:0] $end
+$var reg 2 & t_sel [1:0] $end
+$scope module uut $end
+$var wire 32 ' a [31:0] $end
+$var wire 32 ( b [31:0] $end
+$var wire 32 ) c [31:0] $end
+$var wire 32 * d [31:0] $end
+$var wire 2 + sel [1:0] $end
+$var parameter 32 , WIDTH $end
+$var reg 32 - y [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 ,
+$end
+#0
+$dumpvars
+b0 -
+b0 +
+b0 *
+b0 )
+b0 (
+b0 '
+b0 &
+b0 %
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#10
+b11111111000000000000000000000000 !
+b11111111000000000000000000000000 -
+b11111111 %
+b11111111 *
+b1111111100000000 $
+b1111111100000000 )
+b111111110000000000000000 #
+b111111110000000000000000 (
+b11111111000000000000000000000000 "
+b11111111000000000000000000000000 '
+#20
+b111111110000000000000000 !
+b111111110000000000000000 -
+b1 &
+b1 +
+#30
+b1111111100000000 !
+b1111111100000000 -
+b10 &
+b10 +
+#40
+b11111111 !
+b11111111 -
+b11 &
+b11 +
+#50

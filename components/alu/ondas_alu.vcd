@@ -1,0 +1,146 @@
+$date
+	Sat Dec 13 19:27:21 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module tb_alu $end
+$var wire 32 ! t_s [31:0] $end
+$var wire 1 " t_a_eq_b $end
+$var reg 32 # t_A [31:0] $end
+$var reg 32 $ t_B [31:0] $end
+$var reg 4 % t_sel_op_alu [3:0] $end
+$scope module uut $end
+$var wire 32 & A [31:0] $end
+$var wire 32 ' B [31:0] $end
+$var wire 4 ( sel_op_alu [3:0] $end
+$var wire 1 " a_eq_b $end
+$var parameter 4 ) OP_ADD $end
+$var parameter 4 * OP_AND $end
+$var parameter 4 + OP_MUL $end
+$var parameter 4 , OP_OR $end
+$var parameter 4 - OP_SLL $end
+$var parameter 4 . OP_SLT $end
+$var parameter 4 / OP_SRL $end
+$var parameter 4 0 OP_SUB $end
+$var parameter 4 1 OP_XOR $end
+$var reg 24 2 op_name [23:0] $end
+$var reg 32 3 s [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 1
+b1 0
+b110 /
+b111 .
+b101 -
+b11 ,
+b1000 +
+b10 *
+b0 )
+$end
+#0
+$dumpvars
+b1111 3
+b10000010100010001000100 2
+b0 (
+b101 '
+b1010 &
+b0 %
+b101 $
+b1010 #
+0"
+b1111 !
+$end
+#10
+b101 !
+b101 3
+b10100110101010101000010 2
+b1 %
+b1 (
+#20
+b1111 !
+b1111 3
+b10000010100111001000100 2
+b111100001111 $
+b111100001111 '
+b11111111 #
+b11111111 &
+b10 %
+b10 (
+#30
+b11111111 !
+b11111111 3
+b10011110101001000100000 2
+b1111 $
+b1111 '
+b11110000 #
+b11110000 &
+b11 %
+b11 (
+#40
+b11110101 !
+b11110101 3
+b10110000100111101010010 2
+b11111010 #
+b11111010 &
+b100 %
+b100 (
+#50
+b10000 !
+b10000 3
+b10100110100110001001100 2
+b100 $
+b100 '
+b1 #
+b1 &
+b101 %
+b101 (
+#60
+b100000 !
+b100000 3
+b10100110101001001001100 2
+b1000000000 #
+b1000000000 &
+b110 %
+b110 (
+#70
+b1 !
+b1 3
+b10100110100110001010100 2
+b10100 $
+b10100 '
+b1010 #
+b1010 &
+b111 %
+b111 (
+#80
+b0 !
+b0 3
+b1010 $
+b1010 '
+b10100 #
+b10100 &
+#90
+b11001000 !
+b11001000 3
+b10011010101010101001100 2
+b1000 %
+b1000 (
+#100
+1"
+b0 !
+b0 3
+b10100110101010101000010 2
+b110010 $
+b110010 '
+b110010 #
+b110010 &
+b1 %
+b1 (
+#110

@@ -1,0 +1,10 @@
+24010000  // 0: ADDI R1, R0, 0   (Soma = 0)
+24020001  // 1: ADDI R2, R0, 1   (i = 1)
+24030005  // 2: ADDI R3, R0, 5   (Max = 5)
+24040001  // 3: ADDI R4, R0, 1   (Passo = 1)
+00220800  // 4: ADD  R1, R1, R2  (Soma += i)  <-- LABEL_LOOP
+3C430001  // 5: BEQ  R2, R3, 1   (Se i==5, pula 2 p/ FIM)
+00441000  // 6: ADD  R2, R2, R4  (i++)
+44000004  // 7: J    4           (Pula para endereço 4) -- JUMP ABSOLUTO
+380100C8  // 8: SW   R1, 200(R0) (Salva Soma em Mem[200]) <-- LABEL_FIM
+5C000000  // 9: HALT

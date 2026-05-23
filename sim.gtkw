@@ -1,0 +1,87 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon Dec 15 00:36:23 2025
+[*]
+[dumpfile] "C:\Users\aysle\Documents\UFRN\2025.2\Projeto e Síntese de Sistemas Digitais\microtop\microtop\ondas_microtop_final.vcd"
+[dumpfile_mtime] "Mon Dec 15 00:36:23 2025"
+[dumpfile_size] 6688635341
+[savefile] "C:\Users\aysle\Documents\UFRN\2025.2\Projeto e Síntese de Sistemas Digitais\microtop\microtop\sim.gtkw"
+[timestart] 0
+[size] 1920 1009
+[pos] -1 -1
+*-5.000000 821 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_microtop.
+[treeopen] tb_microtop.uut.
+[treeopen] tb_microtop.uut.datapath_inst.
+[sst_width] 211
+[signals_width] 214
+[sst_expanded] 1
+[sst_vpaned_height] 576
+@28
+tb_microtop.reset
+@820
+[color] 5
+tb_microtop.debug_estado_cpu[120:1]
+[color] 5
+tb_microtop.debug_mux_a[40:1]
+[color] 5
+tb_microtop.debug_mux_b[40:1]
+[color] 5
+tb_microtop.debug_mux_pc[48:1]
+[color] 5
+tb_microtop.debug_mux_reg_a[16:1]
+[color] 5
+tb_microtop.debug_mux_ret_r15[24:1]
+[color] 5
+tb_microtop.debug_mux_source[32:1]
+[color] 5
+tb_microtop.debug_op_ula[24:1]
+@22
+[color] 7
+tb_microtop.uut.datapath_inst.ir[31:0]
+[color] 7
+tb_microtop.uut.op[5:0]
+[color] 7
+tb_microtop.uut.rs[4:0]
+[color] 7
+tb_microtop.uut.rt[4:0]
+[color] 7
+tb_microtop.uut.datapath_inst.immediate[15:0]
+[color] 7
+tb_microtop.uut.rd[4:0]
+[color] 7
+tb_microtop.uut.datapath_inst.shamt[4:0]
+[color] 1
+tb_microtop.uut.datapath_inst.address_data[31:0]
+[color] 1
+tb_microtop.uut.datapath_inst.address_prog[15:0]
+[color] 1
+tb_microtop.uut.datapath_inst.pc_plus_1[15:0]
+[color] 1
+tb_microtop.uut.datapath_inst.pc_plus_offset[15:0]
+tb_microtop.uut.datapath_inst.r0[31:0]
+tb_microtop.uut.datapath_inst.r1[31:0]
+tb_microtop.uut.datapath_inst.r2[31:0]
+tb_microtop.uut.datapath_inst.r3[31:0]
+tb_microtop.uut.datapath_inst.r4[31:0]
+tb_microtop.uut.datapath_inst.r5[31:0]
+tb_microtop.uut.datapath_inst.r6[31:0]
+tb_microtop.uut.datapath_inst.r7[31:0]
+tb_microtop.uut.datapath_inst.r8[31:0]
+tb_microtop.uut.datapath_inst.r9[31:0]
+tb_microtop.uut.datapath_inst.r10[31:0]
+tb_microtop.uut.datapath_inst.r11[31:0]
+tb_microtop.uut.datapath_inst.r12[31:0]
+tb_microtop.uut.datapath_inst.r13[31:0]
+tb_microtop.uut.datapath_inst.r14[31:0]
+tb_microtop.uut.datapath_inst.r15[31:0]
+[color] 2
+tb_microtop.uut.datapath_inst.data_in[31:0]
+@23
+[color] 2
+tb_microtop.uut.datapath_inst.data_out[31:0]
+@22
+[color] 2
+tb_microtop.uut.datapath_inst.data_prog[31:0]
+[pattern_trace] 1
+[pattern_trace] 0

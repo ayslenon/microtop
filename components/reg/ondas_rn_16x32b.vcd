@@ -1,0 +1,499 @@
+$date
+	Sat Dec 13 19:13:59 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module tb_rn_16x32b $end
+$var wire 32 ! r9 [31:0] $end
+$var wire 32 " r8 [31:0] $end
+$var wire 32 # r7 [31:0] $end
+$var wire 32 $ r6 [31:0] $end
+$var wire 32 % r5 [31:0] $end
+$var wire 32 & r4 [31:0] $end
+$var wire 32 ' r3 [31:0] $end
+$var wire 32 ( r2 [31:0] $end
+$var wire 32 ) r15 [31:0] $end
+$var wire 32 * r14 [31:0] $end
+$var wire 32 + r13 [31:0] $end
+$var wire 32 , r12 [31:0] $end
+$var wire 32 - r11 [31:0] $end
+$var wire 32 . r10 [31:0] $end
+$var wire 32 / r1 [31:0] $end
+$var wire 32 0 r0 [31:0] $end
+$var reg 1 1 clk $end
+$var reg 1 2 reset $end
+$var reg 32 3 rn_in [31:0] $end
+$var reg 4 4 rn_ld [3:0] $end
+$var reg 1 5 wr_reg_en $end
+$scope module uut $end
+$var wire 1 1 clk $end
+$var wire 32 6 r0 [31:0] $end
+$var wire 32 7 r1 [31:0] $end
+$var wire 32 8 r10 [31:0] $end
+$var wire 32 9 r11 [31:0] $end
+$var wire 32 : r12 [31:0] $end
+$var wire 32 ; r13 [31:0] $end
+$var wire 32 < r14 [31:0] $end
+$var wire 32 = r15 [31:0] $end
+$var wire 32 > r2 [31:0] $end
+$var wire 32 ? r3 [31:0] $end
+$var wire 32 @ r4 [31:0] $end
+$var wire 32 A r5 [31:0] $end
+$var wire 32 B r6 [31:0] $end
+$var wire 32 C r7 [31:0] $end
+$var wire 32 D r8 [31:0] $end
+$var wire 32 E r9 [31:0] $end
+$var wire 1 2 reset $end
+$var wire 32 F rn_in [31:0] $end
+$var wire 4 G rn_ld [3:0] $end
+$var wire 1 5 wr_reg_en $end
+$var wire 16 H load_enable [15:0] $end
+$scope begin gen_banco[0] $end
+$var parameter 2 I i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 J d [31:0] $end
+$var wire 1 K load $end
+$var wire 1 2 reset $end
+$var parameter 32 L N $end
+$var reg 32 M q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[1] $end
+$var parameter 2 N i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 O d [31:0] $end
+$var wire 1 P load $end
+$var wire 1 2 reset $end
+$var parameter 32 Q N $end
+$var reg 32 R q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[2] $end
+$var parameter 3 S i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 T d [31:0] $end
+$var wire 1 U load $end
+$var wire 1 2 reset $end
+$var parameter 32 V N $end
+$var reg 32 W q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[3] $end
+$var parameter 3 X i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 Y d [31:0] $end
+$var wire 1 Z load $end
+$var wire 1 2 reset $end
+$var parameter 32 [ N $end
+$var reg 32 \ q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[4] $end
+$var parameter 4 ] i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 ^ d [31:0] $end
+$var wire 1 _ load $end
+$var wire 1 2 reset $end
+$var parameter 32 ` N $end
+$var reg 32 a q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[5] $end
+$var parameter 4 b i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 c d [31:0] $end
+$var wire 1 d load $end
+$var wire 1 2 reset $end
+$var parameter 32 e N $end
+$var reg 32 f q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[6] $end
+$var parameter 4 g i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 h d [31:0] $end
+$var wire 1 i load $end
+$var wire 1 2 reset $end
+$var parameter 32 j N $end
+$var reg 32 k q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[7] $end
+$var parameter 4 l i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 m d [31:0] $end
+$var wire 1 n load $end
+$var wire 1 2 reset $end
+$var parameter 32 o N $end
+$var reg 32 p q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[8] $end
+$var parameter 5 q i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 r d [31:0] $end
+$var wire 1 s load $end
+$var wire 1 2 reset $end
+$var parameter 32 t N $end
+$var reg 32 u q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[9] $end
+$var parameter 5 v i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 w d [31:0] $end
+$var wire 1 x load $end
+$var wire 1 2 reset $end
+$var parameter 32 y N $end
+$var reg 32 z q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[10] $end
+$var parameter 5 { i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 | d [31:0] $end
+$var wire 1 } load $end
+$var wire 1 2 reset $end
+$var parameter 32 ~ N $end
+$var reg 32 !" q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[11] $end
+$var parameter 5 "" i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 #" d [31:0] $end
+$var wire 1 $" load $end
+$var wire 1 2 reset $end
+$var parameter 32 %" N $end
+$var reg 32 &" q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[12] $end
+$var parameter 5 '" i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 (" d [31:0] $end
+$var wire 1 )" load $end
+$var wire 1 2 reset $end
+$var parameter 32 *" N $end
+$var reg 32 +" q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[13] $end
+$var parameter 5 ," i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 -" d [31:0] $end
+$var wire 1 ." load $end
+$var wire 1 2 reset $end
+$var parameter 32 /" N $end
+$var reg 32 0" q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[14] $end
+$var parameter 5 1" i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 2" d [31:0] $end
+$var wire 1 3" load $end
+$var wire 1 2 reset $end
+$var parameter 32 4" N $end
+$var reg 32 5" q [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_banco[15] $end
+$var parameter 5 6" i $end
+$scope module reg_inst $end
+$var wire 1 1 clk $end
+$var wire 32 7" d [31:0] $end
+$var wire 1 8" load $end
+$var wire 1 2 reset $end
+$var parameter 32 9" N $end
+$var reg 32 :" q [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 9"
+b1111 6"
+b100000 4"
+b1110 1"
+b100000 /"
+b1101 ,"
+b100000 *"
+b1100 '"
+b100000 %"
+b1011 ""
+b100000 ~
+b1010 {
+b100000 y
+b1001 v
+b100000 t
+b1000 q
+b100000 o
+b111 l
+b100000 j
+b110 g
+b100000 e
+b101 b
+b100000 `
+b100 ]
+b100000 [
+b11 X
+b100000 V
+b10 S
+b100000 Q
+b1 N
+b100000 L
+b0 I
+$end
+#0
+$dumpvars
+b0 :"
+08"
+b0 7"
+b0 5"
+03"
+b0 2"
+b0 0"
+0."
+b0 -"
+b0 +"
+0)"
+b0 ("
+b0 &"
+0$"
+b0 #"
+b0 !"
+0}
+b0 |
+b0 z
+0x
+b0 w
+b0 u
+0s
+b0 r
+b0 p
+0n
+b0 m
+b0 k
+0i
+b0 h
+b0 f
+0d
+b0 c
+b0 a
+0_
+b0 ^
+b0 \
+0Z
+b0 Y
+b0 W
+0U
+b0 T
+b0 R
+0P
+b0 O
+b0 M
+0K
+b0 J
+b0 H
+b0 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+b0 A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 9
+b0 8
+b0 7
+b0 6
+05
+b0 4
+b0 3
+12
+01
+b0 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+b0 *
+b0 )
+b0 (
+b0 '
+b0 &
+b0 %
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#5
+11
+#10
+01
+#13
+1K
+b1 H
+b10101010101010100001000100010001 3
+b10101010101010100001000100010001 F
+b10101010101010100001000100010001 J
+b10101010101010100001000100010001 O
+b10101010101010100001000100010001 T
+b10101010101010100001000100010001 Y
+b10101010101010100001000100010001 ^
+b10101010101010100001000100010001 c
+b10101010101010100001000100010001 h
+b10101010101010100001000100010001 m
+b10101010101010100001000100010001 r
+b10101010101010100001000100010001 w
+b10101010101010100001000100010001 |
+b10101010101010100001000100010001 #"
+b10101010101010100001000100010001 ("
+b10101010101010100001000100010001 -"
+b10101010101010100001000100010001 2"
+b10101010101010100001000100010001 7"
+15
+02
+#15
+b10101010101010100001000100010001 0
+b10101010101010100001000100010001 6
+b10101010101010100001000100010001 M
+11
+#20
+01
+#23
+1d
+0K
+b100000 H
+b10111011101110110010001000100010 3
+b10111011101110110010001000100010 F
+b10111011101110110010001000100010 J
+b10111011101110110010001000100010 O
+b10111011101110110010001000100010 T
+b10111011101110110010001000100010 Y
+b10111011101110110010001000100010 ^
+b10111011101110110010001000100010 c
+b10111011101110110010001000100010 h
+b10111011101110110010001000100010 m
+b10111011101110110010001000100010 r
+b10111011101110110010001000100010 w
+b10111011101110110010001000100010 |
+b10111011101110110010001000100010 #"
+b10111011101110110010001000100010 ("
+b10111011101110110010001000100010 -"
+b10111011101110110010001000100010 2"
+b10111011101110110010001000100010 7"
+b101 4
+b101 G
+#25
+b10111011101110110010001000100010 %
+b10111011101110110010001000100010 A
+b10111011101110110010001000100010 f
+11
+#30
+01
+#33
+18"
+0d
+b1000000000000000 H
+b11001100110011000011001100110011 3
+b11001100110011000011001100110011 F
+b11001100110011000011001100110011 J
+b11001100110011000011001100110011 O
+b11001100110011000011001100110011 T
+b11001100110011000011001100110011 Y
+b11001100110011000011001100110011 ^
+b11001100110011000011001100110011 c
+b11001100110011000011001100110011 h
+b11001100110011000011001100110011 m
+b11001100110011000011001100110011 r
+b11001100110011000011001100110011 w
+b11001100110011000011001100110011 |
+b11001100110011000011001100110011 #"
+b11001100110011000011001100110011 ("
+b11001100110011000011001100110011 -"
+b11001100110011000011001100110011 2"
+b11001100110011000011001100110011 7"
+b1111 4
+b1111 G
+#35
+b11001100110011000011001100110011 )
+b11001100110011000011001100110011 =
+b11001100110011000011001100110011 :"
+11
+#40
+01
+#43
+08"
+b0 H
+b11111111111111111111111111111111 3
+b11111111111111111111111111111111 F
+b11111111111111111111111111111111 J
+b11111111111111111111111111111111 O
+b11111111111111111111111111111111 T
+b11111111111111111111111111111111 Y
+b11111111111111111111111111111111 ^
+b11111111111111111111111111111111 c
+b11111111111111111111111111111111 h
+b11111111111111111111111111111111 m
+b11111111111111111111111111111111 r
+b11111111111111111111111111111111 w
+b11111111111111111111111111111111 |
+b11111111111111111111111111111111 #"
+b11111111111111111111111111111111 ("
+b11111111111111111111111111111111 -"
+b11111111111111111111111111111111 2"
+b11111111111111111111111111111111 7"
+b0 4
+b0 G
+05
+#45
+11
+#50
+01
+#53
+b0 0
+b0 6
+b0 M
+b0 %
+b0 A
+b0 f
+b0 )
+b0 =
+b0 :"
+12
+#55
+11
+#60
+01
+#63

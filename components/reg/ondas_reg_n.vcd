@@ -1,0 +1,87 @@
+$date
+	Sat Dec 13 19:11:49 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module tb_reg_n $end
+$var wire 32 ! q [31:0] $end
+$var reg 1 " clk $end
+$var reg 32 # d [31:0] $end
+$var reg 1 $ load $end
+$var reg 1 % reset $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 32 & d [31:0] $end
+$var wire 1 $ load $end
+$var wire 1 % reset $end
+$var parameter 32 ' N $end
+$var reg 32 ( q [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 '
+$end
+#0
+$dumpvars
+bx (
+b100000000 &
+x%
+x$
+b100000000 #
+0"
+bx !
+$end
+#5
+1"
+#10
+b0 !
+b0 (
+0"
+0$
+1%
+#15
+1"
+#20
+0"
+#22
+b11011110101011011011111011101111 #
+b11011110101011011011111011101111 &
+1$
+0%
+#25
+b11011110101011011011111011101111 !
+b11011110101011011011111011101111 (
+1"
+#30
+0"
+#32
+b10101010101010101011101110111011 #
+b10101010101010101011101110111011 &
+0$
+#35
+1"
+#40
+0"
+#42
+b11001010111111101101000000001101 #
+b11001010111111101101000000001101 &
+1$
+#45
+b11001010111111101101000000001101 !
+b11001010111111101101000000001101 (
+1"
+#50
+0"
+#52
+b0 !
+b0 (
+1%
+#55
+1"
+#57
